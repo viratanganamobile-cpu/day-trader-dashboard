@@ -1,0 +1,15 @@
+# Ignore sensitive configuration
+trader/config.json
+.fyers_config.json
+
+# Ignore cache and temporary files
+__pycache__/
+*.pyc
+fyersApi.log
+fyersRequests.log
+
+# Ignore IDE and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

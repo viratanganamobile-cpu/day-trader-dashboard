@@ -23,4 +23,4 @@ an order on its own. Paper trading is the default.
 
 ## Install
 
-Paste this into Claude:
+Paste this into Claude: Please clone the day trading dashboard repository from GitHub (https://github.com/viratanganamobile-cpu/day-trader-dashboard.git), help me set up my trader/config.json using the provided trader/config.json.example template with my Fyers API credentials, install any required dependencies, and launch the Streamlit dashboard for me.
